@@ -18,7 +18,7 @@ export function Hero({ totalQuantity, onOpenCart }: HeroProps) {
           Cart ({totalQuantity || 0})
         </Button>
       </div>
-      <div className="hero-label">Limited Print Run 2026 · Archival Editions</div>
+      <div className="hero-label">Limited Print Run 2026 · Heirloom Editions</div>
 
       <h1 className="text-4xl md:text-6xl font-normal leading-tight mb-5 max-w-4xl mx-auto">
         The Charlotte Mason<br />
