@@ -44,12 +44,13 @@ function Connector() {
 
 export function Timeline() {
   return (
+    <>
     <div className="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-0">
       <TimelineItem
         year="2025"
         vols="Volumes 1 & 6"
         titles="Home Education & Philosophy of Education"
-        status="Launched ✓"
+        status="Available Now"
         variant="complete"
       />
       <Connector />
@@ -57,8 +58,8 @@ export function Timeline() {
         year="2026"
         vols="Volumes 2 & 3"
         titles="Parents and Children & School Education"
-        status="Preorder Open Now"
-        variant="current"
+        status="Available Now"
+        variant="complete"
       />
       <Connector />
       <TimelineItem
@@ -69,5 +70,17 @@ export function Timeline() {
         variant="future"
       />
     </div>
+    <p className="text-center mt-10 text-ink-muted">
+      Why were 1 &amp; 6 first?{" "}
+      <a
+        href="https://smidgenpress.com/smidgen-press-charlotte-mason-editions/"
+        target="_blank"
+        rel="noopener"
+        className="underline underline-offset-4 hover:text-ink"
+      >
+        Read more at this post&nbsp;<span aria-hidden="true">→</span>
+      </a>
+    </p>
+    </>
   )
 }
