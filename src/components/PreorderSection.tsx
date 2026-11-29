@@ -141,7 +141,18 @@ export function PreorderSection({
             </TabsList>
 
             <TabsContent value="Sewn" className="space-y-0 mt-0">
-              <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-6 text-center">Select Volume &amp; Cover Design</h2>
+              <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2 text-center">Select Volume &amp; Cover Design</h2>
+              <p className="text-center text-ink-muted mb-6">
+                Filigree or typography?{" "}
+                <a
+                  href="https://smidgenpress.com/mason-hardcover-choices/"
+                  target="_blank"
+                  rel="noopener"
+                  className="underline underline-offset-4 hover:text-ink"
+                >
+                  See both cover designs&nbsp;<span aria-hidden="true">→</span>
+                </a>
+              </p>
               <div className="bg-cream-card border-l-3 border-rust p-5 mb-6 rounded-[2px]">
                 Books in stock at US warehouse • New orders will ship after summer 2026 preorders are fulfilled, beginning around December 15, 2026
               </div>
@@ -162,7 +173,6 @@ export function PreorderSection({
                     }}
                     variant={variant}
                     note={null}
-                    designInfoUrl="https://smidgenpress.com/mason-hardcover-choices/"
                     quantity={quantities[volKey] || 0}
                     onQuantityChange={(qty) => onQtyChange(volKey, qty)}
                     options={book.options}
@@ -187,6 +197,17 @@ export function PreorderSection({
                   </Button>
                 </div>
               </div>
+              <p className="mt-6 text-center text-ink-muted">
+                Looking for paperbacks or standard hardcovers?{" "}
+                <a
+                  href="https://shop.smidgenpress.com/products/mason-vol-1-hb"
+                  target="_blank"
+                  rel="noopener"
+                  className="underline underline-offset-4 hover:text-ink"
+                >
+                  Shop other formats&nbsp;<span aria-hidden="true">→</span>
+                </a>
+              </p>
             </TabsContent>
 
             {/*<TabsContent value="Hardcover" className="space-y-0 mt-0">
