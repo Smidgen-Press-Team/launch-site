@@ -19,6 +19,7 @@ export interface ProductVariant {
   id: string;
   title: string;
   price: MoneyV2;
+  compareAtPrice?: MoneyV2 | null;
   availableForSale: boolean;
   image?: Image;
 }

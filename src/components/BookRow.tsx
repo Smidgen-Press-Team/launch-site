@@ -36,9 +36,24 @@ export function BookRow({
 }: BookRowProps) {
   if (!variant) return null
 
-  const displayedPrice = selectedOptionId && prices[selectedOptionId]
-    ? prices[selectedOptionId].price.amount
-    : variant.price.amount;
+  // Price comes from the selected cover design; before one is chosen, use the first design's live price.
+  const priceSource =
+    (selectedOptionId && prices[selectedOptionId]) ||
+    (options[0] && prices[options[0].id]) ||
+    variant;
+  const displayedPrice = priceSource.price.amount;
+  const compareAt = priceSource.compareAtPrice?.amount;
+  const showCompareAt = !!compareAt && parseFloat(compareAt) > parseFloat(displayedPrice);
+  const priceDisplay = (
+    <>
+      {showCompareAt && (
+        <s className="text-ink-muted font-normal text-lg mr-2" aria-label={`Regular price $${parseFloat(compareAt!).toFixed(0)}`}>
+          ${parseFloat(compareAt!).toFixed(0)}
+        </s>
+      )}
+      ${parseFloat(displayedPrice).toFixed(0)}
+    </>
+  );
 
   return (
     <div className="flex flex-col border-b border-border-soft first:border-t">
@@ -57,14 +72,14 @@ export function BookRow({
               </div>
             </div>
             <div className="font-serif text-2xl text-moss font-semibold whitespace-nowrap md:hidden">
-              ${parseFloat(displayedPrice).toFixed(0)}
+              {priceDisplay}
             </div>
           </div>
         </div>
         <div className="flex flex-col items-end gap-3">
           <div className="hidden md:flex items-center gap-4">
             <div className="font-serif text-2xl text-moss font-semibold whitespace-nowrap">
-              ${parseFloat(displayedPrice).toFixed(0)}
+              {priceDisplay}
             </div>
 
             {options.length > 1 && onOptionChange ? (

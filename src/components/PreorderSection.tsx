@@ -190,7 +190,7 @@ export function PreorderSection({
                 {/* <div className="w-full md:max-w-[34rem]">
                   <NameInput acknowledgmentName={acknowledgmentName} setAcknowledgmentName={setAcknowledgmentName} />
                 </div> */}
-                <div className="w-full md:w-auto md:justify-self-end">
+                <div className="justify-self-end">
                   <Button
                     onClick={() => addToCart('sewn')}
                     disabled={hasItemsInFormat('sewn') && isFormatMissingSelection('sewn')}
@@ -201,7 +201,6 @@ export function PreorderSection({
                   </Button>
                 </div>
               </div>
-              <p className="mt-3 text-xs italic text-ink-muted">Charged now · Ships summer 2026 · Ebook included free</p>
             </TabsContent>
 
             {/*<TabsContent value="Hardcover" className="space-y-0 mt-0">

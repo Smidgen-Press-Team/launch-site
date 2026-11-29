@@ -252,6 +252,10 @@ export const PRICES_QUERY = `
               amount
               currencyCode
             }
+            compareAtPrice {
+              amount
+              currencyCode
+            }
             availableForSale
             image {
               url
