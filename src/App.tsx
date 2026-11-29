@@ -62,7 +62,7 @@ export default function App() {
         status={status}
         attributes={attributes}
       />
-      <div className="p-2 justify-center items-center bg-gold text-white w-full flex"><span>Discount codes and full FAQ: <a href="https://smidgenpress.com/home-education-series-faqs" target="_blank" className="underline hover:text-black">View the guide →</a></span></div>
+      <div className="p-2 justify-center items-center bg-gold text-white w-full flex"><span>Project information, timeline, and FAQs: <a href="https://smidgenpress.com/home-education-series-faqs" target="_blank" className="underline hover:text-black">View the guide →</a></span></div>
 
       <Hero
         totalQuantity={totalQuantity || 0}
