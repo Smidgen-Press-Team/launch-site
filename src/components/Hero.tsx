@@ -25,7 +25,7 @@ export function Hero({ totalQuantity, onOpenCart }: HeroProps) {
         <em className="italic text-gold-light">Home Education Series</em>
       </h1>
       <p className="text-lg md:text-xl max-w-[34rem] mx-auto mb-8 leading-normal">
-        Sewn, archival hardcovers made to be handed down. Limited printing, 300 copies of each volume.
+        Sewn, archival hardcovers made to be handed down. Limited printing of 300 copies per volume.
       </p>
     </header>
   );
