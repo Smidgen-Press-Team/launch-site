@@ -141,7 +141,7 @@ export function PreorderSection({
             </TabsList>
 
             <TabsContent value="Sewn" className="space-y-0 mt-0">
-              <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2 text-center">Select Volume &amp; Cover Design</h2>
+              <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2 text-center">Select Volumes &amp; Cover Design</h2>
               <p className="text-center text-ink-muted mb-6">
                 Filigree or typography?{" "}
                 <a
