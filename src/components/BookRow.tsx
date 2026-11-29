@@ -1,3 +1,4 @@
+import type React from "react";
 import {
   Select,
   SelectContent,
@@ -13,7 +14,7 @@ import { QuantityControl } from "./QuantityControl"
 export interface BookRowProps {
   product: Product
   variant?: ProductVariant
-  note: string
+  note: React.ReactNode
   quantity: number
   onQuantityChange: (qty: number) => void
   options?: ProductOption[]

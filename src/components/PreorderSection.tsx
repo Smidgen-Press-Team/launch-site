@@ -41,6 +41,21 @@ interface PreorderSectionProps {
 //     </div>
 //   );
 // };
+const SEWN_NOTE = (
+  <>
+    Choose hardcover design under dust jacket: filigree or typography (
+    <a
+      href="https://smidgenpress.com/mason-hardcover-choices/"
+      target="_blank"
+      rel="noopener"
+      className="underline underline-offset-2 hover:text-ink"
+    >
+      more info
+    </a>
+    )
+  </>
+);
+
 export function PreorderSection({
   isLoading,
   // acknowledgmentName,
@@ -78,8 +93,8 @@ export function PreorderSection({
 
   return (
     <section className="py-16 px-6 max-w-200 mx-auto bg-mid-soft">
-      <div className="ornament text-gold text-center text-xl mb-4"></div>
-      <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-9 text-center">Select Volume &amp; Cover Design</h2>
+      <div className="ornament text-gold text-center text-xl mb-9"></div>
+
 
       {isLoading ? (
         <div className="py-20 text-center italic text-ink-muted">Loading formats...</div>
@@ -141,6 +156,7 @@ export function PreorderSection({
             </TabsList>
 
             <TabsContent value="Sewn" className="space-y-0 mt-0">
+              <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-6 text-center">Select Volume &amp; Cover Design</h2>
               <div className="bg-cream-card border-l-3 border-rust p-5 mb-6 rounded-[2px]">
                 Books in stock at US warehouse • New orders will ship after summer 2026 preorders are fulfilled, beginning around December 15, 2026
               </div>
@@ -160,7 +176,7 @@ export function PreorderSection({
                       vol_number: { value: book.vol }
                     }}
                     variant={variant}
-                    note={book.subtitle}
+                    note={SEWN_NOTE}
                     quantity={quantities[volKey] || 0}
                     onQuantityChange={(qty) => onQtyChange(volKey, qty)}
                     options={book.options}
