@@ -69,7 +69,7 @@ export default function App() {
         onOpenCart={() => setIsCartOpen(true)}
       />
       <DeadlineBanner />
-      <div><img src={mockup} alt="Smidgen Press Charlotte Mason Home Education Series mockup" className="md:p-20 m-auto" /></div>
+      <div><img src={mockup} alt="All six volumes of the Smidgen Press Charlotte Mason Home Education Series in green cloth hardcovers (digital mockup)" className="md:p-20 m-auto w-full max-w-[1354px]" /></div>
 
 
 
