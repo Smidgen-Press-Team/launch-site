@@ -21,6 +21,7 @@ export interface BookRowProps {
   selectedOptionId?: string
   onOptionChange?: (id: string) => void
   prices?: Record<string, ProductVariant>
+  designInfoUrl?: string
 }
 
 export function BookRow({
@@ -32,7 +33,8 @@ export function BookRow({
   options = [],
   selectedOptionId,
   onOptionChange,
-  prices = {}
+  prices = {},
+  designInfoUrl
 }: BookRowProps) {
   if (!variant) return null
 
@@ -67,9 +69,11 @@ export function BookRow({
               <h3 className="font-serif text-xl font-medium leading-snug mb-1">
                 {product.title}
               </h3>
-              <div className="text-[15px] color-ink-muted italic leading-snug mb-4">
-                {note}
-              </div>
+              {note ? (
+                <div className="text-[15px] color-ink-muted italic leading-snug mb-4">
+                  {note}
+                </div>
+              ) : null}
             </div>
             <div className="font-serif text-2xl text-moss font-semibold whitespace-nowrap md:hidden">
               {priceDisplay}
@@ -100,8 +104,21 @@ export function BookRow({
           {options.length > 1 && onOptionChange && (
             <div className="flex w-full items-end gap-3 md:block md:w-50">
               <div className="flex-1 md:w-auto">
-                <label className="block text-[10px] font-semibold tracking-wider uppercase text-ink-muted mb-2">
+                <label className="block text-xs font-semibold tracking-wider uppercase text-ink-muted mb-2">
                   Choose Cover Design
+                  {designInfoUrl ? (
+                    <>
+                      {" "}
+                      <a
+                        href={designInfoUrl}
+                        target="_blank"
+                        rel="noopener"
+                        className="normal-case tracking-normal font-normal underline underline-offset-2 hover:text-ink whitespace-nowrap"
+                      >
+                        (more info)
+                      </a>
+                    </>
+                  ) : null}
                 </label>
                 <Select value={selectedOptionId || ""} onValueChange={onOptionChange}>
                   <SelectTrigger className={`h-9 text-sm ${!selectedOptionId ? "border-rust/50 text-rust" : ""}`}>

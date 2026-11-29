@@ -41,21 +41,6 @@ interface PreorderSectionProps {
 //     </div>
 //   );
 // };
-const SEWN_NOTE = (
-  <>
-    Choose hardcover design under dust jacket: filigree or typography (
-    <a
-      href="https://smidgenpress.com/mason-hardcover-choices/"
-      target="_blank"
-      rel="noopener"
-      className="underline underline-offset-2 hover:text-ink"
-    >
-      more info
-    </a>
-    )
-  </>
-);
-
 export function PreorderSection({
   isLoading,
   // acknowledgmentName,
@@ -176,7 +161,8 @@ export function PreorderSection({
                       vol_number: { value: book.vol }
                     }}
                     variant={variant}
-                    note={SEWN_NOTE}
+                    note={null}
+                    designInfoUrl="https://smidgenpress.com/mason-hardcover-choices/"
                     quantity={quantities[volKey] || 0}
                     onQuantityChange={(qty) => onQtyChange(volKey, qty)}
                     options={book.options}
