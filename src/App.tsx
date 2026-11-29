@@ -1,4 +1,4 @@
-import compare from "@/assets/compare.jpg";
+import compare from "@/assets/compare-wide.webp";
 import features from "@/assets/features.webp";
 import mockup from "@/assets/mockup.webp";
 import { CartDrawer } from "@/components/CartDrawer";
@@ -83,7 +83,7 @@ export default function App() {
         </div>
       </section>
       <section>
-        <img className="m-auto items-center md:w-150 md:py-14" src={compare} alt="Comparison of the Filigree and Typography hardcover formats" />
+        <img className="m-auto items-center md:w-200 md:py-14" src={compare} alt="Hardcover design options: the Typography cover and the Filigree cover, shown side by side with a dust jacket" />
       </section>
       <div className="w-full m-auto bg-mid-soft">
         <PreorderSection
