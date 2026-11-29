@@ -78,9 +78,8 @@ export function PreorderSection({
 
   return (
     <section className="py-16 px-6 max-w-200 mx-auto bg-mid-soft">
-      <div className="section-subtitle">Summer 2026</div>
-      <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2">Choose Your Format</h2>
-      <div className="ornament text-gold text-center text-xl mb-9"></div>
+      <div className="ornament text-gold text-center text-xl mb-4"></div>
+      <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-9 text-center">Select Volume &amp; Cover Design</h2>
 
       {isLoading ? (
         <div className="py-20 text-center italic text-ink-muted">Loading formats...</div>
@@ -96,9 +95,15 @@ export function PreorderSection({
             >
               <TabsTrigger
                 value="Sewn"
-                className="data-active:bg-ink data-active:text-parchment rounded-none bg-cream-card w-full h-full py-3.5 px-4 text-xs font-medium tracking-[0.1em] uppercase flex flex-col gap-1"
+                className="data-active:bg-ink data-active:text-parchment rounded-none bg-cream-card w-full h-full py-4 px-4 text-sm font-medium tracking-[0.1em] uppercase flex flex-col gap-1.5 whitespace-normal"
               >
-                Premium hardcover <span className="text-[10px] lowercase normal-case opacity-80">$55 / vol</span>
+                Premium hardcover
+                <span className="text-base normal-case tracking-normal">
+                  <s className="opacity-70">$60</s> $55 / vol through Dec. 31, 2026
+                </span>
+                <span className="text-xs normal-case tracking-normal font-normal opacity-90">
+                  Smyth sewn hardcover binding with dust jacket | Acid-free paper stock | Limited print run
+                </span>
               </TabsTrigger>
               {/* <TabsTrigger
                 disabled
@@ -137,7 +142,7 @@ export function PreorderSection({
 
             <TabsContent value="Sewn" className="space-y-0 mt-0">
               <div className="bg-cream-card border-l-3 border-rust p-5 mb-6 rounded-[2px]">
-                Smyth sewn hardcover binding with dust jacket | Acid-free paper stock |<strong className="text-rust"> Limited print run</strong>
+                Books in stock at US warehouse • New orders will ship after summer 2026 preorders are fulfilled, beginning around December 15, 2026
               </div>
               {PRODUCT_CONFIG.sewn.map(book => {
                 const volKey = `sewn-${book.vol}`;
