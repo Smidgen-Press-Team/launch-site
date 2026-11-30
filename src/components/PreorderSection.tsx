@@ -142,6 +142,11 @@ export function PreorderSection({
 
             <TabsContent value="Sewn" className="space-y-0 mt-0">
               <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2 text-center">Select Volumes &amp; Cover Design</h2>
+              <div className="flex justify-center mb-3">
+                <span className="inline-block bg-rust text-white text-xs font-medium tracking-[0.1em] uppercase px-4 py-1.5 rounded-full">
+                  Free shipping when you order 2 or more
+                </span>
+              </div>
               <p className="text-center text-ink-muted mb-6">
                 Filigree or typography?{" "}
                 <a
