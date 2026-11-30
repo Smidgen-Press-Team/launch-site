@@ -154,7 +154,7 @@ export function PreorderSection({
                 </a>
               </p>
               <div className="bg-cream-card border-l-3 border-rust p-5 mb-6 rounded-[2px]">
-                Books in stock at US warehouse • New orders will ship after summer 2026 preorders are fulfilled, beginning around December 15, 2026
+                Ordering these editions from outside the US? Email hello(@)SmidgenPress(.)com for a custom invoice.
               </div>
               {PRODUCT_CONFIG.sewn.map(book => {
                 const volKey = `sewn-${book.vol}`;
@@ -209,7 +209,7 @@ export function PreorderSection({
                 </a>
               </p>
               <p className="mt-2 text-center text-ink-muted">
-                Ordering these editions from outside the US? Email hello(@)smidgenpress(.)com for a custom invoice.
+                Books in stock at US warehouse • New orders will ship after summer 2026 preorders are fulfilled, beginning around December 15, 2026
               </p>
             </TabsContent>
 
