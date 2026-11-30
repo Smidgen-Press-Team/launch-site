@@ -144,8 +144,11 @@ export function PreorderSection({
               <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2 text-center">Select Volumes &amp; Cover Design</h2>
               <div className="flex justify-center mb-3">
                 <span className="inline-block bg-rust text-white text-xs font-medium tracking-[0.1em] uppercase px-4 py-1.5 rounded-full">
-                  Free shipping when you order 2 or more
+                  Free US shipping when you order 2 or more
                 </span>
+              </div>
+              <div className="bg-cream-card border-l-3 border-rust p-5 mb-6 rounded-[2px]">
+                Ordering these editions from outside the US? Email hello(@)SmidgenPress(.)com for a custom invoice.
               </div>
               <p className="text-center text-ink-muted mb-6">
                 Filigree or typography?{" "}
@@ -158,9 +161,6 @@ export function PreorderSection({
                   See both cover designs&nbsp;<span aria-hidden="true">→</span>
                 </a>
               </p>
-              <div className="bg-cream-card border-l-3 border-rust p-5 mb-6 rounded-[2px]">
-                Ordering these editions from outside the US? Email hello(@)SmidgenPress(.)com for a custom invoice.
-              </div>
               {PRODUCT_CONFIG.sewn.map(book => {
                 const volKey = `sewn-${book.vol}`;
                 const selectedId = selectedOptions[volKey];
