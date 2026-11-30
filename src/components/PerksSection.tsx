@@ -12,8 +12,8 @@ export function PerksSection() {
   return (
     <section className="bg-warm-mid py-16 px-6">
       <div className="max-w-[60rem] mx-auto">
-        <div className="section-subtitle">Testimonials</div>
-        <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2">What Readers Love</h2>
+        <div className="section-subtitle text-center">Testimonials</div>
+        <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-2 text-center">What Readers Love</h2>
         <div className="ornament text-gold text-center text-xl mb-9"></div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
