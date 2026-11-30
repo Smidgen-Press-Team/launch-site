@@ -208,6 +208,9 @@ export function PreorderSection({
                   Shop other formats&nbsp;<span aria-hidden="true">→</span>
                 </a>
               </p>
+              <p className="mt-2 text-center text-ink-muted">
+                Ordering these editions from outside the US? Email hello(@)smidgenpress(.)com for a custom invoice.
+              </p>
             </TabsContent>
 
             {/*<TabsContent value="Hardcover" className="space-y-0 mt-0">

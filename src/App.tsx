@@ -83,7 +83,7 @@ export default function App() {
         </div>
       </section>
       <section>
-        <img className="m-auto items-center md:w-200 md:py-14" src={compare} alt="Hardcover design options: the Typography cover and the Filigree cover, shown side by side with a dust jacket" />
+        <img className="m-auto items-center md:w-150 md:py-14" src={compare} alt="Hardcover design options: the Typography cover and the Filigree cover, shown side by side with a dust jacket" />
       </section>
       <div className="w-full m-auto bg-mid-soft">
         <PreorderSection
