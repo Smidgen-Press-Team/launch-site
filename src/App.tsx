@@ -77,7 +77,7 @@ export default function App() {
       <section className="bg-cream-card md:border-b border-border-soft py-14 px-6" role="main">
         <div className="max-w-[60rem] mx-auto">
           <div className="section-subtitle mb-2 text-center">The Home Education Series Restoration</div>
-          <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-8 text-center">Smidgen Press | A Six-Volume Journey</h2>
+          <h2 className="font-serif text-[1.875rem] font-medium leading-tight mb-8 text-center">Smidgen Press<span className="hidden md:inline"> | </span><br className="md:hidden" /><span className="whitespace-nowrap">A Six-Volume Journey</span></h2>
           <Timeline />
         </div>
       </section>
