@@ -202,7 +202,7 @@ export function PreorderSection({
                   </Button>
                 </div>
               </div>
-              <p className="mt-6 text-center text-ink-muted">
+              <p className="mt-6 text-center text-base text-ink-muted">
                 Looking for paperbacks or standard hardcovers?{" "}
                 <a
                   href="https://shop.smidgenpress.com/products/mason-vol-1-hb"
@@ -213,8 +213,8 @@ export function PreorderSection({
                   Shop other formats&nbsp;<span aria-hidden="true">→</span>
                 </a>
               </p>
-              <p className="mt-2 text-center text-ink-muted">
-                Books in stock at US warehouse • New orders will ship after summer 2026 preorders are fulfilled, beginning around December 15, 2026
+              <p className="mt-2 text-center text-base text-ink-muted">
+                Books in stock at US warehouse • Shipping resumes week of January 4th
               </p>
             </TabsContent>
 
